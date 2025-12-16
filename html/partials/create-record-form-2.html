@@ -1,0 +1,27 @@
+<h2>Create Record</h2>
+
+<form
+  hx-post="/actions/submit-form-2.php"
+  hx-target="#page-content"
+  hx-swap="beforeend"
+>
+
+  <div class="mb-3">
+    <label class="form-label">Name</label>
+    <input type="text" name="name" class="form-control" required>
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Email</label>
+    <input type="email" name="email" class="form-control" required>
+  </div>
+
+  <button type="submit" class="btn btn-primary">
+    Submit
+  </button>
+
+</form>
+
+<p class="text-muted mt-3">
+  Each submit will append a new toast (no replacement of page content).
+</p>

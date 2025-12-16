@@ -1,0 +1,22 @@
+<h2>Live Preview (hx-trigger)</h2>
+
+<p class="text-muted">
+  This example sends requests automatically as you type.
+</p>
+
+<input
+  type="text"
+  class="form-control mb-3"
+  name="message"
+  placeholder="Type something..."
+  hx-get="/actions/preview.php"
+  hx-trigger="keyup changed delay:500ms"
+  hx-target="#preview-result"
+>
+
+<div
+  id="preview-result"
+  class="alert alert-secondary"
+>
+  Waiting for input...
+</div>
